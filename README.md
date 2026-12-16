@@ -75,8 +75,8 @@ const qooz = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=paedayz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=30,03203c,0a3d62&title_color=48cae4&icon_color=00b4d8&text_color=caf0f8" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paedayz&layout=compact&langs_count=8&hide_border=true&bg_color=30,03203c,0a3d62&title_color=48cae4&text_color=caf0f8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=paedayz&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=14400&hide_border=true&bg_color=30,03203c,0a3d62&title_color=48cae4&icon_color=00b4d8&text_color=caf0f8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paedayz&layout=compact&langs_count=8&cache_seconds=14400&hide_border=true&bg_color=30,03203c,0a3d62&title_color=48cae4&text_color=caf0f8" />
 
 <img src="https://streak-stats.demolab.com?user=paedayz&hide_border=true&background=30,03203C,0A3D62&ring=00B4D8&fire=48CAE4&currStreakNum=CAF0F8&currStreakLabel=48CAE4&sideNums=CAF0F8&sideLabels=90E0EF&dates=90E0EF&stroke=0582CA" />
 
